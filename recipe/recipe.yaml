@@ -12,7 +12,7 @@ source:
   sha256: 88c6d0e029b95de1214d66d8efd666f047288b34c62394a7f6ea4ab864c38c34
 
 build:
-  number: 0
+  number: 1
   noarch: python
   script: ${{ PYTHON }} -m pip install . -vv
 
@@ -43,6 +43,7 @@ requirements:
     # conda-forge package brings it along.  Users pick its MPI build
     # ("esmf=*=mpi_openmpi_*") at install time; see the Setup page.
     - esmpy
+    - esmf
 
 tests:
   - python:
