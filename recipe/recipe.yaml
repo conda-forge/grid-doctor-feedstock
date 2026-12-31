@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "2612.0.0"
+  version: "2612.0.1"
 
 package:
   name: grid-doctor
@@ -9,10 +9,10 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/g/grid-doctor/grid_doctor-${{ version }}.tar.gz
-  sha256: 88c6d0e029b95de1214d66d8efd666f047288b34c62394a7f6ea4ab864c38c34
+  sha256: 80093be1920ac9ebcc7e771e7a220bb0b4681dc7df308ced8edbb7baa6c4e667
 
 build:
-  number: 1
+  number: 0
   noarch: python
   script: ${{ PYTHON }} -m pip install . -vv
 
